@@ -19,6 +19,7 @@ import { bot } from './bot.ts';
 import { brain } from './brain.ts';
 import { briefcase } from './briefcase.ts';
 import { brush } from './brush.ts';
+import { bug } from './bug.ts';
 import { building } from './building.ts';
 import { bus } from './bus.ts';
 import { cake } from './cake.ts';
@@ -49,7 +50,9 @@ import { cpu } from './cpu.ts';
 import { crop } from './crop.ts';
 import { crown } from './crown.ts';
 import { cupSoda } from './cup-soda.ts';
+import { database } from './database.ts';
 import { dice } from './dice.ts';
+import { discord } from './discord.ts';
 import { discount } from './discount.ts';
 import { download } from './download.ts';
 import { droplet } from './droplet.ts';
@@ -57,6 +60,7 @@ import { edit } from './edit.ts';
 import { expand } from './expand.ts';
 import { externalLink } from './external-link.ts';
 import { eye } from './eye.ts';
+import { facebook } from './facebook.ts';
 import { file } from './file.ts';
 import { fileLock } from './file-lock.ts';
 import { filter } from './filter.ts';
@@ -68,6 +72,8 @@ import { frown } from './frown.ts';
 import { gamepad } from './gamepad.ts';
 import { gift } from './gift.ts';
 import { gitBranch } from './git-branch.ts';
+import { github } from './github.ts';
+import { gitlab } from './gitlab.ts';
 import { globe } from './globe.ts';
 import { graduationCap } from './graduation-cap.ts';
 import { handshake } from './handshake.ts';
@@ -75,15 +81,18 @@ import { headphones } from './headphones.ts';
 import { heart } from './heart.ts';
 import { home } from './home.ts';
 import { image } from './image.ts';
+import { instagram } from './instagram.ts';
 import { key } from './key.ts';
 import { laptop } from './laptop.ts';
 import { layoutDashboard } from './layout-dashboard.ts';
 import { layoutGrid } from './layout-grid.ts';
 import { layoutList } from './layout-list.ts';
 import { leaf } from './leaf.ts';
+import { leetcode } from './leetcode.ts';
 import { library } from './library.ts';
 import { lightbulb } from './lightbulb.ts';
 import { link } from './link.ts';
+import { linkedin } from './linkedin.ts';
 import { loader } from './loader.ts';
 import { location } from './location.ts';
 import { lock } from './lock.ts';
@@ -96,6 +105,7 @@ import { map } from './map.ts';
 import { maximize } from './maximize.ts';
 import { menu } from './menu.ts';
 import { messageSquarePlus } from './message-square-plus.ts';
+import { meta } from './meta.ts';
 import { mic } from './mic.ts';
 import { microscope } from './microscope.ts';
 import { minimize } from './minimize.ts';
@@ -114,7 +124,9 @@ import { paperclip } from './paperclip.ts';
 import { penTool } from './pen-tool.ts';
 import { pencil } from './pencil.ts';
 import { phone } from './phone.ts';
+import { piggyBank } from './piggy-bank.ts';
 import { pin } from './pin.ts';
+import { pinterest } from './pinterest.ts';
 import { pipette } from './pipette.ts';
 import { pizza } from './pizza.ts';
 import { plane } from './plane.ts';
@@ -122,6 +134,7 @@ import { play } from './play.ts';
 import { plus } from './plus.ts';
 import { presentation } from './presentation.ts';
 import { puzzle } from './puzzle.ts';
+import { reddit } from './reddit.ts';
 import { refresh } from './refresh.ts';
 import { rocket } from './rocket.ts';
 import { ruler } from './ruler.ts';
@@ -141,8 +154,11 @@ import { shieldAlert } from './shield-alert.ts';
 import { shieldCheck } from './shield-check.ts';
 import { ship } from './ship.ts';
 import { sidebar } from './sidebar.ts';
+import { slack } from './slack.ts';
 import { smile } from './smile.ts';
 import { sparkles } from './sparkles.ts';
+import { spotify } from './spotify.ts';
+import { stackoverflow } from './stackoverflow.ts';
 import { star } from './star.ts';
 import { store } from './store.ts';
 import { sun } from './sun.ts';
@@ -151,6 +167,7 @@ import { terminal } from './terminal.ts';
 import { thumbsDown } from './thumbs-down.ts';
 import { thumbsUp } from './thumbs-up.ts';
 import { ticket } from './ticket.ts';
+import { tiktok } from './tiktok.ts';
 import { train } from './train.ts';
 import { trash } from './trash.ts';
 import { treePine } from './tree-pine.ts';
@@ -158,6 +175,7 @@ import { trendingDown } from './trending-down.ts';
 import { trendingUp } from './trending-up.ts';
 import { trophy } from './trophy.ts';
 import { truck } from './truck.ts';
+import { twitterX } from './twitter-x.ts';
 import { umbrella } from './umbrella.ts';
 import { upload } from './upload.ts';
 import { user } from './user.ts';
@@ -169,11 +187,13 @@ import { video } from './video.ts';
 import { volume } from './volume.ts';
 import { wandSparkles } from './wand-sparkles.ts';
 import { webhook } from './webhook.ts';
+import { whatsapp } from './whatsapp.ts';
 import { wifi } from './wifi.ts';
 import { wind } from './wind.ts';
 import { wine } from './wine.ts';
 import { workflow } from './workflow.ts';
 import { x } from './x.ts';
+import { youtube } from './youtube.ts';
 
 /** The groups, in the order the nav shows them. */
 export const ICON_GROUPS: readonly IconGroup[] = [
@@ -195,6 +215,7 @@ export const ICON_GROUPS: readonly IconGroup[] = [
   'Miscellaneous and engagement',
   'Development and devices',
   'Play and objects',
+  'Brands and social',
 ];
 
 /** How a group is headed in the search, where the component groups also stand. */
@@ -254,6 +275,7 @@ export const ICONS: readonly IconDoc[] = [
   discount,
   gift,
   store,
+  piggyBank,
   location,
   globe,
   link,
@@ -366,9 +388,11 @@ export const ICONS: readonly IconDoc[] = [
   rocket,
   terminal,
   code,
+  database,
   server,
   laptop,
   gitBranch,
+  bug,
   mousePointer,
   trophy,
   gamepad,
@@ -377,4 +401,21 @@ export const ICONS: readonly IconDoc[] = [
   dice,
   puzzle,
   anchor,
+  github,
+  gitlab,
+  leetcode,
+  stackoverflow,
+  linkedin,
+  instagram,
+  facebook,
+  meta,
+  twitterX,
+  youtube,
+  tiktok,
+  reddit,
+  pinterest,
+  discord,
+  slack,
+  whatsapp,
+  spotify,
 ];

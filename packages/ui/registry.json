@@ -1783,6 +1783,22 @@
       ]
     },
     {
+      "name": "icon-piggy-bank",
+      "type": "icons",
+      "title": "Piggy bank icon",
+      "description": "Piggy bank, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/piggy-bank.css",
+        "icons/piggy-bank.tsx",
+        {
+          "path": "icons/piggy-bank.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
       "name": "icon-location",
       "type": "icons",
       "title": "Location icon",
@@ -3575,6 +3591,22 @@
       ]
     },
     {
+      "name": "icon-database",
+      "type": "icons",
+      "title": "Database icon",
+      "description": "Database, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/database.css",
+        "icons/database.tsx",
+        {
+          "path": "icons/database.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
       "name": "icon-server",
       "type": "icons",
       "title": "Server icon",
@@ -3618,6 +3650,22 @@
         "icons/git-branch.tsx",
         {
           "path": "icons/git-branch.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-bug",
+      "type": "icons",
+      "title": "Bug icon",
+      "description": "Bug, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/bug.css",
+        "icons/bug.tsx",
+        {
+          "path": "icons/bug.ts",
           "framework": "html"
         }
       ]
@@ -3746,6 +3794,278 @@
         "icons/anchor.tsx",
         {
           "path": "icons/anchor.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-github",
+      "type": "icons",
+      "title": "GitHub icon",
+      "description": "GitHub, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/github.css",
+        "icons/github.tsx",
+        {
+          "path": "icons/github.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-gitlab",
+      "type": "icons",
+      "title": "GitLab icon",
+      "description": "GitLab, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/gitlab.css",
+        "icons/gitlab.tsx",
+        {
+          "path": "icons/gitlab.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-leetcode",
+      "type": "icons",
+      "title": "LeetCode icon",
+      "description": "LeetCode, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/leetcode.css",
+        "icons/leetcode.tsx",
+        {
+          "path": "icons/leetcode.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-stackoverflow",
+      "type": "icons",
+      "title": "Stack Overflow icon",
+      "description": "Stack Overflow, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/stackoverflow.css",
+        "icons/stackoverflow.tsx",
+        {
+          "path": "icons/stackoverflow.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-linkedin",
+      "type": "icons",
+      "title": "LinkedIn icon",
+      "description": "LinkedIn, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/linkedin.css",
+        "icons/linkedin.tsx",
+        {
+          "path": "icons/linkedin.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-instagram",
+      "type": "icons",
+      "title": "Instagram icon",
+      "description": "Instagram, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/instagram.css",
+        "icons/instagram.tsx",
+        {
+          "path": "icons/instagram.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-facebook",
+      "type": "icons",
+      "title": "Facebook icon",
+      "description": "Facebook, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/facebook.css",
+        "icons/facebook.tsx",
+        {
+          "path": "icons/facebook.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-meta",
+      "type": "icons",
+      "title": "Meta icon",
+      "description": "Meta, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/meta.css",
+        "icons/meta.tsx",
+        {
+          "path": "icons/meta.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-twitter-x",
+      "type": "icons",
+      "title": "X (Twitter) icon",
+      "description": "X (Twitter), animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/twitter-x.css",
+        "icons/twitter-x.tsx",
+        {
+          "path": "icons/twitter-x.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-youtube",
+      "type": "icons",
+      "title": "YouTube icon",
+      "description": "YouTube, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/youtube.css",
+        "icons/youtube.tsx",
+        {
+          "path": "icons/youtube.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-tiktok",
+      "type": "icons",
+      "title": "TikTok icon",
+      "description": "TikTok, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/tiktok.css",
+        "icons/tiktok.tsx",
+        {
+          "path": "icons/tiktok.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-reddit",
+      "type": "icons",
+      "title": "Reddit icon",
+      "description": "Reddit, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/reddit.css",
+        "icons/reddit.tsx",
+        {
+          "path": "icons/reddit.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-pinterest",
+      "type": "icons",
+      "title": "Pinterest icon",
+      "description": "Pinterest, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/pinterest.css",
+        "icons/pinterest.tsx",
+        {
+          "path": "icons/pinterest.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-discord",
+      "type": "icons",
+      "title": "Discord icon",
+      "description": "Discord, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/discord.css",
+        "icons/discord.tsx",
+        {
+          "path": "icons/discord.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-slack",
+      "type": "icons",
+      "title": "Slack icon",
+      "description": "Slack, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/slack.css",
+        "icons/slack.tsx",
+        {
+          "path": "icons/slack.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-whatsapp",
+      "type": "icons",
+      "title": "WhatsApp icon",
+      "description": "WhatsApp, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/whatsapp.css",
+        "icons/whatsapp.tsx",
+        {
+          "path": "icons/whatsapp.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-spotify",
+      "type": "icons",
+      "title": "Spotify icon",
+      "description": "Spotify, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/spotify.css",
+        "icons/spotify.tsx",
+        {
+          "path": "icons/spotify.ts",
           "framework": "html"
         }
       ]

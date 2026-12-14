@@ -63,7 +63,9 @@ export function docs(): void {
     });
   });
 
-  // On this page: the section in view is the one in ink.
+  // On this page: the section in view is the one in ink, and a long list scrolls to keep it in sight.
+  const contents = document.querySelector<HTMLElement>('.docs-toc');
+  let marked: HTMLAnchorElement | undefined;
   const links = [...document.querySelectorAll<HTMLAnchorElement>('.docs-toc-link')];
   const headings = links
     .map((link) => document.getElementById(decodeURIComponent(link.hash.slice(1))))
@@ -75,6 +77,13 @@ export function docs(): void {
       for (const heading of headings) if (heading.getBoundingClientRect().top <= line) current = heading;
       for (const link of links) link.toggleAttribute('aria-current', link.hash === `#${current?.id}`);
       for (const link of links) if (link.hasAttribute('aria-current')) link.setAttribute('aria-current', 'true');
+      const now = links.find((link) => link.hasAttribute('aria-current'));
+      if (!now || now === marked || !contents) return;
+      marked = now;
+      const box = contents.getBoundingClientRect();
+      const row = now.getBoundingClientRect();
+      if (row.top < box.top + 8) contents.scrollTop -= box.top + 8 - row.top;
+      else if (row.bottom > box.bottom - 8) contents.scrollTop += row.bottom - (box.bottom - 8);
     };
     addEventListener('scroll', mark, { passive: true });
     mark();
