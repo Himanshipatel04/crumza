@@ -5,6 +5,8 @@ export interface PageOptions extends HeadOptions {
   readonly body: string;
   /** The icon sprite, shared with the docs. */
   readonly sprite: string;
+  /** Stylesheets the page loads after the site's own: the icons' motion, on the icon pages alone. */
+  readonly styles?: readonly string[];
 }
 
 /** The mark: a rounded square with a bite out of its corner, a crumb. It takes the brand's tone. */
@@ -30,6 +32,7 @@ const PLACES: readonly (readonly [string, string, string])[] = [
   ['Home', '/', 'i-home'],
   ['Docs', '/docs/', 'i-book'],
   ['Components', '/docs/components/', 'i-basics'],
+  ['Icons', '/docs/icons/', 'i-shapes'],
   ['Compare', '/compare/shadcn-ui/', 'i-columns'],
 ];
 
@@ -74,14 +77,17 @@ const THEME_TOGGLE = `<button class="cz-button cz-theme-toggle" data-variant="gh
 
 /** One page: the head, a slim bar with the mark, the page itself, a tab bar on phones, and a compact foot. */
 export function page(options: PageOptions): string {
-  const { body, sprite, path } = options;
+  const { body, sprite, path, styles = [] } = options;
   const nav = PLACES.slice(1)
     .map(([label, href]) => `<a class="site-nav-link" href="${href}"${current(path, href)}>${label}</a>`)
     .join('');
-  const tabs = PLACES.map(
-    ([label, href, glyph]) =>
-      `<a class="cz-tabbar-item" href="${href}"${current(path, href)}>${icon(glyph)}<span>${label}</span></a>`,
-  ).join('');
+  // Four tabs fit a phone with every label whole; Icons stays in the bar on wider screens and in the docs menu.
+  const tabs = PLACES.filter(([, href]) => href !== '/docs/icons/')
+    .map(
+      ([label, href, glyph]) =>
+        `<a class="cz-tabbar-item" href="${href}"${current(path, href)}>${icon(glyph)}<span>${label}</span></a>`,
+    )
+    .join('');
   return `<!doctype html>
 <html lang="en" data-cz-corners="squircle" data-cz-density="comfortable">
 <head>
@@ -91,7 +97,7 @@ ${head(options)}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..500&family=Geist+Mono:wght@400..500&display=swap">
 <link rel="stylesheet" href="/site.css">
-</head>
+${styles.map((href) => `<link rel="stylesheet" href="${href}">\n`).join('')}</head>
 <body>
 ${sprite}
 <div class="cz-app site">

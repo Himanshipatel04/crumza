@@ -1,5 +1,6 @@
-@import "./crumza/crumza.css";
+@import "./crumza/site-kit.css";
 @import "./docs/docs.css";
+@import "./docs/icons/icons.css";
 @import "./blocks/blocks.css";
 @import "./apps/apps.css";
 
