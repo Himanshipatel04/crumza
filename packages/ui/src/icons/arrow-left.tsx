@@ -20,15 +20,20 @@ export function ArrowLeftIcon(props: IconProps): ReactElement {
 export function ArrowLeftIcon2(props: IconProps): ReactElement {
   return (
     <AnimatedIcon {...props} icon="arrow-left-2">
-      <g data-part="d1">
-        <path d="M20.5 12L19 12" />
+      <g data-part="echo">
+        <circle cx="12" cy="12" r="9.5" />
       </g>
-      <g data-part="d2">
-        <path d="M16 12L14 12" />
+      <g data-part="ring">
+        <circle data-fill="solid" cx="12" cy="12" r="9.5" />
       </g>
-      <g data-part="head">
-        <path d="M11 12L5.5 12" />
-        <path data-fill="solid" d="M11 17.5L5.5 12L11 6.5" />
+      <g data-part="arrow">
+        <path data-fill="cutout" d="M16 12L8 12" />
+        <path data-fill="cutout" d="M11.5 8.5L8 12L11.5 15.5" />
+      </g>
+      <g data-part="sparks">
+        <path d="M0.8 12L-1 12" />
+        <path d="M2.1 7.1L0.5 6.2" />
+        <path d="M2.1 16.9L0.5 17.8" />
       </g>
     </AnimatedIcon>
   );
@@ -38,15 +43,21 @@ export function ArrowLeftIcon2(props: IconProps): ReactElement {
 export function ArrowLeftIcon3(props: IconProps): ReactElement {
   return (
     <AnimatedIcon {...props} icon="arrow-left-3">
-      <g data-part="bar">
-        <path d="M4 19L4 5" />
-      </g>
       <g data-part="shock">
-        <path d="M1.3999999999999986 15L1.3999999999999986 9" />
+        <circle cx="19.5" cy="12" r="1.5" />
+      </g>
+      <g data-part="sparks">
+        <path d="M19.5 7.6L19.5 5.6" />
+        <path d="M19.5 16.4L19.5 18.4" />
+        <path d="M22.6 8.9L24 7.5" />
+        <path d="M22.6 15.1L24 16.5" />
+      </g>
+      <g data-part="dot">
+        <circle data-fill="solid" cx="19.5" cy="12" r="1.5" />
       </g>
       <g data-part="arrow">
-        <path d="M20 12L8.5 12" />
-        <path data-fill="solid" d="M13.5 17L8.5 12L13.5 7" />
+        <path d="M15 12L4.5 12" />
+        <path data-fill="solid" d="M10 6.5L4.5 12L10 17.5" />
       </g>
     </AnimatedIcon>
   );

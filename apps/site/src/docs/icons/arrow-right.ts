@@ -15,13 +15,15 @@ export const arrowRight: IconDoc = {
     {
       id: 'arrow-right-2',
       label: 'Arrow right 2',
-      motion: 'A dashed arrow: the head lunges right as the dashes behind it bunch up and follow.',
+      motion:
+        'An arrow in a ring: the arrow winds back and whirls right round like a compass needle while the ring wobbles, then lands with a ripple and sparks.',
     },
     {
       id: 'arrow-right-3',
       label: 'Arrow right 3',
-      motion: 'An arrow to a line: it hits the bar on its right, which gives way with a small shock, and both settle.',
+      motion:
+        'An arrow from a dot: the arrow swirls into the dot, which throbs and swells, then bursts and fires the arrow back out to the right.',
     },
   ],
-  notes: ['Arrow right 3, which stops at a line, reads as to the end: the last page, or the end of a list.'],
+  notes: ['Arrow right 2, in its ring, stands alone as a round button: the next slide, or the next step.'],
 };

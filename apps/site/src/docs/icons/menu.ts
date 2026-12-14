@@ -5,7 +5,7 @@ export const menu: IconDoc = {
   name: 'Menu',
   group: 'Navigation and layout',
   summary:
-    'Opens the navigation. Three bars, a cross or a grid of apps, for the navigation a narrow screen tucks away.',
+    'Opens the navigation. Three bars, even or stepped, or just two, for the navigation a narrow screen tucks away.',
   tags: ['menu', 'hamburger', 'navigation', 'list'],
   designs: [
     {
@@ -18,15 +18,13 @@ export const menu: IconDoc = {
       id: 'menu-2',
       label: 'Menu 2',
       motion:
-        'The middle bar slips away and the outer two swing into a cross while the whole icon turns, then fold back.',
+        'Three bars that step down in length: each twirls like a baton in turn, lands, then they bounce their lengths like an equaliser.',
     },
     {
       id: 'menu-3',
       label: 'Menu 3',
-      motion: 'A grid of apps: its corners and edges spin apart and shrink to nothing, then spring back into place.',
+      motion: 'Two bars like jaws: they open wide on a hinge and chomp shut twice, crumbs flying, then settle.',
     },
   ],
-  notes: [
-    'Menu 2 passes through a cross on the way, so it reads well on a button that opens a sheet and closes it again.',
-  ],
+  notes: ['Menu 3 rests as two bars, the lighter mark for a crowded title bar.'],
 };

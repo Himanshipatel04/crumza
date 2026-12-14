@@ -15,12 +15,14 @@ export const arrowLeft: IconDoc = {
     {
       id: 'arrow-left-2',
       label: 'Arrow left 2',
-      motion: 'A dashed arrow: the head lunges left as the dashes behind it bunch up and follow.',
+      motion:
+        'An arrow in a ring: the arrow winds back and whirls right round like a compass needle while the ring wobbles, then lands with a ripple and sparks.',
     },
     {
       id: 'arrow-left-3',
       label: 'Arrow left 3',
-      motion: 'An arrow to a line: it hits the bar on its left, which gives way with a small shock, and both settle.',
+      motion:
+        'An arrow from a dot: the arrow swirls into the dot, which throbs and swells, then bursts and fires the arrow back out to the left.',
     },
   ],
   notes: [
