@@ -1,4 +1,5 @@
 import type { IconDoc, IconGroup } from '../types.ts';
+import { anchor } from './anchor.ts';
 import { apple } from './apple.ts';
 import { arrowLeft } from './arrow-left.ts';
 import { arrowRight } from './arrow-right.ts';
@@ -41,12 +42,14 @@ import { cloudLightning } from './cloud-lightning.ts';
 import { cloudRain } from './cloud-rain.ts';
 import { cloudSnow } from './cloud-snow.ts';
 import { cloudSun } from './cloud-sun.ts';
+import { code } from './code.ts';
 import { coffee } from './coffee.ts';
 import { copy } from './copy.ts';
 import { cpu } from './cpu.ts';
 import { crop } from './crop.ts';
 import { crown } from './crown.ts';
 import { cupSoda } from './cup-soda.ts';
+import { dice } from './dice.ts';
 import { discount } from './discount.ts';
 import { download } from './download.ts';
 import { droplet } from './droplet.ts';
@@ -62,14 +65,18 @@ import { flag } from './flag.ts';
 import { flame } from './flame.ts';
 import { folder } from './folder.ts';
 import { frown } from './frown.ts';
+import { gamepad } from './gamepad.ts';
 import { gift } from './gift.ts';
+import { gitBranch } from './git-branch.ts';
 import { globe } from './globe.ts';
 import { graduationCap } from './graduation-cap.ts';
 import { handshake } from './handshake.ts';
+import { headphones } from './headphones.ts';
 import { heart } from './heart.ts';
 import { home } from './home.ts';
 import { image } from './image.ts';
 import { key } from './key.ts';
+import { laptop } from './laptop.ts';
 import { layoutDashboard } from './layout-dashboard.ts';
 import { layoutGrid } from './layout-grid.ts';
 import { layoutList } from './layout-list.ts';
@@ -96,6 +103,8 @@ import { minus } from './minus.ts';
 import { moon } from './moon.ts';
 import { more } from './more.ts';
 import { mountain } from './mountain.ts';
+import { mousePointer } from './mouse-pointer.ts';
+import { music } from './music.ts';
 import { navigation } from './navigation.ts';
 import { network } from './network.ts';
 import { notebook } from './notebook.ts';
@@ -112,6 +121,7 @@ import { plane } from './plane.ts';
 import { play } from './play.ts';
 import { plus } from './plus.ts';
 import { presentation } from './presentation.ts';
+import { puzzle } from './puzzle.ts';
 import { refresh } from './refresh.ts';
 import { rocket } from './rocket.ts';
 import { ruler } from './ruler.ts';
@@ -122,6 +132,7 @@ import { scanFace } from './scan-face.ts';
 import { school } from './school.ts';
 import { search } from './search.ts';
 import { send } from './send.ts';
+import { server } from './server.ts';
 import { settings } from './settings.ts';
 import { shapes } from './shapes.ts';
 import { share } from './share.ts';
@@ -133,8 +144,10 @@ import { sidebar } from './sidebar.ts';
 import { smile } from './smile.ts';
 import { sparkles } from './sparkles.ts';
 import { star } from './star.ts';
+import { store } from './store.ts';
 import { sun } from './sun.ts';
 import { target } from './target.ts';
+import { terminal } from './terminal.ts';
 import { thumbsDown } from './thumbs-down.ts';
 import { thumbsUp } from './thumbs-up.ts';
 import { ticket } from './ticket.ts';
@@ -143,6 +156,8 @@ import { trash } from './trash.ts';
 import { treePine } from './tree-pine.ts';
 import { trendingDown } from './trending-down.ts';
 import { trendingUp } from './trending-up.ts';
+import { trophy } from './trophy.ts';
+import { truck } from './truck.ts';
 import { umbrella } from './umbrella.ts';
 import { upload } from './upload.ts';
 import { user } from './user.ts';
@@ -178,6 +193,8 @@ export const ICON_GROUPS: readonly IconGroup[] = [
   'Security and privacy',
   'Interface and layout',
   'Miscellaneous and engagement',
+  'Development and devices',
+  'Play and objects',
 ];
 
 /** How a group is headed in the search, where the component groups also stand. */
@@ -236,6 +253,7 @@ export const ICONS: readonly IconDoc[] = [
   cart,
   discount,
   gift,
+  store,
   location,
   globe,
   link,
@@ -281,6 +299,7 @@ export const ICONS: readonly IconDoc[] = [
   plane,
   train,
   bus,
+  truck,
   bike,
   ship,
   navigation,
@@ -345,4 +364,17 @@ export const ICONS: readonly IconDoc[] = [
   frown,
   crown,
   rocket,
+  terminal,
+  code,
+  server,
+  laptop,
+  gitBranch,
+  mousePointer,
+  trophy,
+  gamepad,
+  music,
+  headphones,
+  dice,
+  puzzle,
+  anchor,
 ];

@@ -1767,6 +1767,22 @@
       ]
     },
     {
+      "name": "icon-store",
+      "type": "icons",
+      "title": "Store icon",
+      "description": "Store, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/store.css",
+        "icons/store.tsx",
+        {
+          "path": "icons/store.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
       "name": "icon-location",
       "type": "icons",
       "title": "Location icon",
@@ -2482,6 +2498,22 @@
         "icons/bus.tsx",
         {
           "path": "icons/bus.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-truck",
+      "type": "icons",
+      "title": "Truck icon",
+      "description": "Truck, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/truck.css",
+        "icons/truck.tsx",
+        {
+          "path": "icons/truck.ts",
           "framework": "html"
         }
       ]
@@ -3506,6 +3538,214 @@
         "icons/rocket.tsx",
         {
           "path": "icons/rocket.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-terminal",
+      "type": "icons",
+      "title": "Terminal icon",
+      "description": "Terminal, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/terminal.css",
+        "icons/terminal.tsx",
+        {
+          "path": "icons/terminal.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-code",
+      "type": "icons",
+      "title": "Code icon",
+      "description": "Code, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/code.css",
+        "icons/code.tsx",
+        {
+          "path": "icons/code.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-server",
+      "type": "icons",
+      "title": "Server icon",
+      "description": "Server, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/server.css",
+        "icons/server.tsx",
+        {
+          "path": "icons/server.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-laptop",
+      "type": "icons",
+      "title": "Laptop icon",
+      "description": "Laptop, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/laptop.css",
+        "icons/laptop.tsx",
+        {
+          "path": "icons/laptop.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-git-branch",
+      "type": "icons",
+      "title": "Git branch icon",
+      "description": "Git branch, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/git-branch.css",
+        "icons/git-branch.tsx",
+        {
+          "path": "icons/git-branch.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-mouse-pointer",
+      "type": "icons",
+      "title": "Mouse pointer icon",
+      "description": "Mouse pointer, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/mouse-pointer.css",
+        "icons/mouse-pointer.tsx",
+        {
+          "path": "icons/mouse-pointer.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-trophy",
+      "type": "icons",
+      "title": "Trophy icon",
+      "description": "Trophy, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/trophy.css",
+        "icons/trophy.tsx",
+        {
+          "path": "icons/trophy.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-gamepad",
+      "type": "icons",
+      "title": "Gamepad icon",
+      "description": "Gamepad, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/gamepad.css",
+        "icons/gamepad.tsx",
+        {
+          "path": "icons/gamepad.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-music",
+      "type": "icons",
+      "title": "Music icon",
+      "description": "Music, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/music.css",
+        "icons/music.tsx",
+        {
+          "path": "icons/music.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-headphones",
+      "type": "icons",
+      "title": "Headphones icon",
+      "description": "Headphones, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/headphones.css",
+        "icons/headphones.tsx",
+        {
+          "path": "icons/headphones.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-dice",
+      "type": "icons",
+      "title": "Dice icon",
+      "description": "Dice, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/dice.css",
+        "icons/dice.tsx",
+        {
+          "path": "icons/dice.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-puzzle",
+      "type": "icons",
+      "title": "Puzzle icon",
+      "description": "Puzzle, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/puzzle.css",
+        "icons/puzzle.tsx",
+        {
+          "path": "icons/puzzle.ts",
+          "framework": "html"
+        }
+      ]
+    },
+    {
+      "name": "icon-anchor",
+      "type": "icons",
+      "title": "Anchor icon",
+      "description": "Anchor, animated, in one design.",
+      "categories": ["icons"],
+      "registryDependencies": ["core", "icon"],
+      "files": [
+        "icons/anchor.css",
+        "icons/anchor.tsx",
+        {
+          "path": "icons/anchor.ts",
           "framework": "html"
         }
       ]
